@@ -525,3 +525,33 @@ footer {
         transition-duration: 0.01ms !important;
     }
 }
+/* ACCESSIBILITY IMPROVEMENTS */
+
+/* Improve navigation link contrast */
+.nav-links a {
+    color: #293B50;
+}
+
+/* Darker hover colour */
+.nav-links a:hover {
+    color: #405F7D;
+}
+
+/* Visible keyboard focus */
+a:focus-visible {
+    outline: 3px solid #293B50;
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+/* Improve link visibility */
+.contact-links a,
+.btn {
+    color: #FFFFFF;
+    background: #405F7D;
+}
+
+/* Maintain readable text */
+body {
+    color: #293B50;
+}
